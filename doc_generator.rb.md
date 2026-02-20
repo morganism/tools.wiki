@@ -1,5 +1,7 @@
 # doc_generator
 
+:scroll:<sup>[source](https://github.com/morganism/tools/tree/master/doc_generator)</sup>
+
 > Reads a Ruby script, sends it to the Anthropic Claude API for analysis, and generates a GitHub Wiki Markdown page, a plain-text usage/help file, and a groff-formatted man page.
 
 **Version:** 1.0.0  
