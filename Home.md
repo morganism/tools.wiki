@@ -2,4 +2,6 @@
 
 A collection of useful tooling
 
-[doc_generator.rb](https://github.com/morganism/tools/wiki/doc_generator.rb) :scroll:<sup>[source](https://github.com/morganism/tools/tree/master/doc_generator)</sup>
+[doc_generator.rb](https://github.com/morganism/tools/wiki/doc_generator.rb) <sup>[<span title="source code">:scroll:</span>](https://github.com/morganism/tools/tree/master/doc_generator)</sup> <span title="Reads a script, sends it to the Anthropic Claude API for analysis, and generates a GitHub Wiki Markdown page, a plain-text usage/help file, and a groff-formatted man page.">Reads a script, sends it to the Anthropic Claude API for analysis, and generates a GitHub Wiki Markdown page ...</span>
+
+
